@@ -1,8 +1,8 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.15",
-  "manifestSha256": "8cd5579f2c8269cd35dedbb68d9804fb792715d0598490bb11372ce062bb3d4b",
-  "validatedAt": "2026-11-28T22:21:13.601Z",
+  "version": "1.0.17",
+  "manifestSha256": "0939c911b07c0569371ae4a8e150f0dc3128397ff47c2d3a5b1069e84d043b59",
+  "validatedAt": "2026-11-28T22:29:36.623Z",
   "results": {
     "openai": {
       "checks": {
