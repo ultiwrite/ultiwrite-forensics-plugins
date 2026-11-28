@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ultiwrite-forensics",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
   "author": {
     "name": "DWS Offshore Fund",
@@ -78,7 +78,7 @@
         }
       },
       "publication": {
-        "release_notes": "Ultiwrite Forensics 1.0.14: requires explicit confirm:true on the one-unit MCP partial-evidence unlock. Omitted or non-true confirmation returns guidance before any ledger transaction. Examination accounting, temporary retention and complete artifact retrieval remain unchanged."
+        "release_notes": "Ultiwrite Forensics 1.0.15 adds source-bound cell comparisons for supported spreadsheet formulas. Use capabilities_get to check workbook support, then read worksheet and archive-member evidence using findings_get."
       }
     }
   }
