@@ -2,25 +2,25 @@
 
 The public connector repository for **Ultiwrite Forensics**, the document-forensics and metadata product at [ultiwrite.co](https://ultiwrite.co).
 
-**MCP endpoint:** `https://mcp.ultiwrite.co/mcp` · **Connector package version:** 1.0.17
+**MCP endpoint:** `https://mcp.ultiwrite.co/mcp` · **Connector package version:** 1.0.18
 
 Connect with OAuth using your own Ultiwrite Forensics account. Connecting grants no analysis units; examinations use this product's balance. The separate Ultiwrite business-diligence product and its registrations remain independent.
 
 | Client | Install |
 |---|---|
-| Claude Code | `claude plugin marketplace add dennis430/ultiwrite-forensics-plugins`, then `claude plugin install ultiwrite-forensics@ultiwrite-forensics` |
+| Claude Code | `claude plugin marketplace add ultiwrite/ultiwrite-forensics-plugins`, then `claude plugin install ultiwrite-forensics@ultiwrite-forensics` |
 | Claude | Add `https://mcp.ultiwrite.co/mcp` in Settings → Connectors → Add custom connector |
 | Cursor | Use the root `mcp.json` or the [Cursor files](cursor/) |
 | ChatGPT | Add the remote endpoint as an OAuth custom app where developer mode is available; [review package](chatgpt/) |
 | Codex | Use [config.toml.example](config.toml.example), then `codex mcp login ultiwrite-forensics` |
-| Gemini CLI | `gemini extensions install https://github.com/dennis430/ultiwrite-forensics-plugins`, then `/mcp auth ultiwrite-forensics` |
+| Gemini CLI | `gemini extensions install https://github.com/ultiwrite/ultiwrite-forensics-plugins`, then `/mcp auth ultiwrite-forensics` |
 | VS Code / GitHub Copilot | [Setup guide](guides/vscode-github-copilot.md) |
 | Grok Build | [Native package and separate pinned catalog contribution](grok-build/) |
 | EmDash | [Custom HTTP MCP and per-agent setup](guides/emdash.md) |
-| Google Antigravity | [Prepared native layout](antigravity/) |
+| Google Antigravity | [Native layout](antigravity/) (local and Remote Agents OAuth callbacks supported) |
 | Meta Muse | [Official connector review packet](META-MUSE-REVIEW.md) and [native Muse Code settings](muse-code/) |
 | Grok Bot | [Platform readiness and prepared integration packet](PLATFORM-COMPATIBILITY.md) |
-| REST clients | Download the [CLI](release/ultiwrite-forensics-cli-1.0.17.zip), [TypeScript SDK](release/ultiwrite-forensics-sdk-typescript-1.0.17.zip), or [Python SDK](release/ultiwrite-forensics-sdk-python-1.0.17.zip). Create a product API key in [Developers](https://ultiwrite.co/developers). |
+| REST clients | Download the [CLI](release/ultiwrite-forensics-cli-1.0.18.zip), [TypeScript SDK](release/ultiwrite-forensics-sdk-typescript-1.0.18.zip), or [Python SDK](release/ultiwrite-forensics-sdk-python-1.0.18.zip). Create a product API key in [Developers](https://ultiwrite.co/developers). |
 | Other clients | [Installation guide](INSTALL.md) and [MCP documentation](https://ultiwrite.co/docs/mcp) |
 
 The Claude marketplace and root Cursor/Codex/Gemini manifests are installable repository layouts. The [release folder](release/) contains per-platform packages, a separate OpenAI portal overlay, a Grok Build contribution and an offline handoff bundle and SHA-256 checksums. Microsoft 365 requires a portal-issued OAuth reference before submission. A public GitHub repository is **not** evidence of marketplace listing, native-host acceptance or a new backend deployment. The connector version and the running server version can differ.

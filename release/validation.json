@@ -1,8 +1,8 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.17",
-  "manifestSha256": "0939c911b07c0569371ae4a8e150f0dc3128397ff47c2d3a5b1069e84d043b59",
-  "validatedAt": "2026-11-28T22:29:36.623Z",
+  "version": "1.0.18",
+  "manifestSha256": "a3fe0284ba7acdf2c33bfe53d5c2a8ce87aaf2beaa4d952b51d4f0ba19e15f07",
+  "validatedAt": "2026-12-22T08:55:23.770Z",
   "results": {
     "openai": {
       "checks": {
@@ -269,7 +269,7 @@
   },
   "externalDependencies": {
     "grok-build": [
-      "Native Grok Build verification, Dennis's brand ownership proof for the personal-account repository, full-catalog CI and explicit upstream submission authorization remain required. Contribution currently pins the existing public package, not the new unpublished package."
+      "Native Grok Build verification, Dennis's brand ownership proof for the organization-owned repository, full-catalog CI and explicit upstream submission authorization remain required. Contribution currently pins the existing public package, not the new unpublished package."
     ],
     "claude": [
       "Run `claude plugin validate` against both the plugin and marketplace directories in an environment with the current Claude CLI. This build environment has no `claude` executable; structural archive checks passed but are not native-host proof."

@@ -1,6 +1,6 @@
 # Platform compatibility and submission tailoring
 
-Release 1.0.17 carries one product identity and remote OAuth endpoint. Host layouts are adapters around that contract, not independent backends. Use the applicable prepared layout and current official host documentation. `connection-profile.json` is a product-owned portable description for integration planning, not an official host manifest or a command to paste into every client.
+Release 1.0.18 carries one product identity and remote OAuth endpoint. Host layouts are adapters around that contract, not independent backends. Use the applicable prepared layout and current official host documentation. `connection-profile.json` is a product-owned portable description for integration planning, not an official host manifest or a command to paste into every client.
 
 | Platform | Use these artifacts | Installation/review focus | Evidence still required |
 |---|---|---|---|
@@ -8,7 +8,7 @@ Release 1.0.17 carries one product identity and remote OAuth endpoint. Host layo
 | Claude / Claude Code | Root marketplace and `claude/` | Repository plugin installation and remote connector submission are separate routes; preserve connection recovery | Current authenticated host journey and separate connector-directory review |
 | Cursor | Root `.cursor-plugin/`, `mcp.json`, `cursor/` | OAuth remote URL and one connector per workspace; relative assets | Current native journey and official marketplace review |
 | Codex | Root `.codex-plugin/`, `.mcp.json`, `config.toml.example`, `codex/` | Login through `codex mcp login ultiwrite-forensics`; portable OpenAI and Codex compatibility manifests stay separate | Current version compatibility and authenticated host journey |
-| Google Antigravity | `antigravity/` | Native manifest/config are prepared; validate using the installed supported CLI and current host requirements | Native CLI proof, OAuth journey, and any partner intake |
+| Google Antigravity | `antigravity/` | Native manifest/config prepared; both local (`https://antigravity.google/oauth-callback`) and Remote Agents (`https://antigravity.google.com/oauth/callback`) OAuth callbacks supported | Native CLI proof, interactive OAuth consent, and any partner intake |
 | Gemini CLI | Root extension and `gemini-cli/` | Repository extension installation, `/mcp auth`, and runtime capabilities | Authenticated CLI journey; gallery acceptance is separate |
 | Grok Build | `grok-build/` | Native `.grok-plugin` artifact and separate catalog contribution; contribution pin may refer to an older public version | Current immutable public pin, brand proof, official full-catalog checks and actual native journey |
 | Grok Bot / Grokbot | `guides/grok.md`, portable profile and review guide | Shared publisher intake is distinct from Grok Build. Use exactly the supported product in the current form | In-app tests, owner prerequisites and current form review; no invented bot SDK |
@@ -17,7 +17,7 @@ Release 1.0.17 carries one product identity and remote OAuth endpoint. Host layo
 | Meta Muse Code | `muse-code/settings.json.example`, `muse-code/README.md`, `guides/muse-code.md` | Official native settings use schema_version 1 and mcp_servers with streamable_http; login/logout through muse mcp and inspect /mcp | Prepared client configuration; authenticated native account/examination journey is not run; this does not submit the consumer directory |
 | EmDash | `guides/emdash.md`, portable profile and review guide | Official coding-orchestrator documentation describes custom HTTP MCP and per-agent sync; it does not define a universal plugin ZIP or OAuth callback | Each target agent must support HTTP MCP and complete native OAuth; full examination proof and any directory route remain unverified |
 | Microsoft 365 Copilot | `microsoft-365/` | Teams app `agentConnectors` package and separate OAuth portal configuration | Genuine portal-issued DCR reference, tenant tests and review; package remains blocked for submission until then |
-| Official MCP Registry | `server.json`, `mcp-registry/` | Validate reverse-DNS entry, independently prove namespace ownership | Namespace proof, publisher validation and authorized publication |
+| Official MCP Registry | `server.json`, `mcp-registry/` | Active published listing `co.ultiwrite/forensics` | Republish after version bumps via DNS proof and `mcp-publisher` |
 | VS Code / GitHub Copilot | `guides/vscode-github-copilot.md` | HTTP server configuration and OAuth sign-in; no automatic Microsoft 365 support | Current installed-client proof and any separate registry acceptance |
 | Mistral Le Chat / Vibe | `guides/mistral.md` | Remote OAuth connector or documented CLI configuration | Supported host version and native account/examination journey |
 | Cline, Warp, Glama | `secondary/` | Channel-specific prepared files or instructions, with provenance | Channel's current schema, owner prerequisites and review |

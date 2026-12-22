@@ -21,7 +21,7 @@ claude mcp add --transport http ultiwrite-forensics https://mcp.ultiwrite.co/mcp
 Then run `/mcp` to authenticate. Install from the public plugin repository:
 
 ```
-/plugin marketplace add dennis430/ultiwrite-forensics-plugins
+/plugin marketplace add ultiwrite/ultiwrite-forensics-plugins
 /plugin install ultiwrite-forensics@ultiwrite-forensics
 ```
 

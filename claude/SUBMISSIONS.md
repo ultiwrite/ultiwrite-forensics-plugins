@@ -1,6 +1,6 @@
 # Directory and publication status
 
-This public repository contains connector source layouts and prepared packages, version 1.0.17. Publishing files to GitHub does not publish a directory listing or prove native-host acceptance.
+This public repository contains connector source layouts and prepared packages, version 1.0.18. Publishing files to GitHub does not publish a directory listing or prove native-host acceptance.
 
 | Target | Public files | Remaining external step |
 |---|---|---|
@@ -9,9 +9,9 @@ This public repository contains connector source layouts and prepared packages, 
 | Cursor | Root plugin and `cursor/` | Repository/deeplink installation available; marketplace review is separate |
 | Codex | Root plugin, `.mcp.json`, config example and `codex/` | OAuth installation; no hosted listing implied |
 | Gemini CLI | Root extension and `gemini-cli/` | Repository installation; gallery discovery/acceptance is separate |
-| Google Antigravity | `antigravity/` | Partner intake and native validation |
+| Google Antigravity | `antigravity/` | Local and Remote Agents OAuth callbacks supported; partner intake and interactive consent pending |
 | Microsoft 365 Copilot | `microsoft-365/` | **Blocked for submission** until the Developer Portal issues the DCR reference |
-| Official MCP Registry | Root `server.json` and `mcp-registry/` | Prove ownership of ultiwrite.co, validate with mcp-publisher, and explicitly authorize publication |
+| Official MCP Registry | Root `server.json` and `mcp-registry/` | Active published listing `co.ultiwrite/forensics`; republish with `mcp-publisher` on version bumps |
 | Grok Bot / Cursor form | `guides/grok.md` | Separate shared review route; actual native tests required before tested assertion; Grok consumer is coming soon |
 | Grok Build | `grok-build/` native package and pinned catalog contribution | Current contribution pins existing public 1.0.4; regenerate after approved public update; ownership proof and native/full-catalog checks remain |
 | EmDash | `guides/emdash.md`, portable connection profile, reviewer journey | Configure the current custom HTTP MCP interface and intended agent sync; prove OAuth and complete examination in the installed client |
