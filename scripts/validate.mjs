@@ -146,6 +146,10 @@ export async function validatePublic(directory) {
       }
     }
     assert.ok(members.every((p) => !p.startsWith('/') && !p.split('/').includes('..')), 'Unsafe archive paths');
+    const archiveText = execFileSync('unzip', ['-p', path], { encoding: 'latin1', maxBuffer: 50_000_000 });
+    for (const pattern of forbidden) assert.doesNotMatch(archiveText, pattern, `Secret pattern in archive ${target}`);
+    const requiresOrgRepoOnly = major > 1 || (major === 1 && (minor > 0 || (minor === 0 && patch >= 18)));
+    if (requiresOrgRepoOnly) assert.doesNotMatch(archiveText, /dennis430/i, `Obsolete dennis430 reference in archive ${target}`);
     if (target === 'openai-portal') {
       assert.ok(members.includes('plugin.json'));
       assert.ok(members.includes('mcp.json'));

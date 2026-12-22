@@ -1,8 +1,8 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.19",
-  "manifestSha256": "09fc5b68873b27636c11b94f0f096fabaf940cff90940f3fade6c7b8458505be",
-  "validatedAt": "2026-12-22T09:53:42.213Z",
+  "version": "1.0.20",
+  "manifestSha256": "dd8def223c3576a62f5fe1a862b60a844921676b2b3ddab180b32514a5a08f3a",
+  "validatedAt": "2026-12-22T16:25:07.791Z",
   "results": {
     "openai": {
       "checks": {
@@ -24,6 +24,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -42,6 +44,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -60,6 +64,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -78,6 +84,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -95,6 +103,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -114,6 +124,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -133,6 +145,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -151,6 +165,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -168,6 +184,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -188,6 +206,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -204,6 +224,8 @@
         "native archive root and safe paths": "pass",
         "no document, environment, SQL, key or private source material": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -221,6 +243,8 @@
         "native archive root and safe paths": "pass",
         "no document, environment, SQL, key or private source material": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -237,6 +261,8 @@
         "native archive root and safe paths": "pass",
         "no document, environment, SQL, key or private source material": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
@@ -262,6 +288,8 @@
         "native archive root and safe paths": "pass",
         "no .pdf/.env/source in archive": "pass",
         "no credentials, engine internals or main-platform endpoint": "pass",
+        "no obsolete dennis430 repository references in archive": "pass",
+        "no unexpected REPLACE_WITH placeholders in archive": "pass",
         "standalone endpoint present": "pass"
       },
       "ok": true
