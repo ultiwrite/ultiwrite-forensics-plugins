@@ -85,3 +85,11 @@ test('unapproved JavaScript module spellings cannot bypass the explicit validato
     delete release.files[path]; await writeFile(join(root, 'PUBLIC_RELEASE.json'), JSON.stringify(release));
   }
 }));
+
+test('obsolete dennis430 repository ownership is rejected even if rehashed', () => fixture(async (root) => {
+  const identity = JSON.parse(await readFile(join(root, 'identity.json'), 'utf8'));
+  const obsoleteIdentity = structuredClone(identity);
+  obsoleteIdentity.packages.publicRepository.name = 'dennis430/ultiwrite-forensics-plugins';
+  await revise(root, 'identity.json', JSON.stringify(obsoleteIdentity));
+  await assert.rejects(validatePublic(root), /ultiwrite\/ultiwrite-forensics-plugins/);
+}));

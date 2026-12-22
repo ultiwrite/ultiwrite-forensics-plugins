@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ultiwrite-forensics",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
   "author": {
     "name": "DWS Offshore Fund",
@@ -78,7 +78,7 @@
         }
       },
       "publication": {
-        "release_notes": "Ultiwrite Forensics 1.0.18 adds Antigravity Remote Agents OAuth callback support, RFC 7591 registration metadata validation, workflow prompts, and organization-owned repository metadata under ultiwrite/ultiwrite-forensics-plugins. All source-bound findings, spreadsheet cell comparisons, and dual PDF reports remain available."
+        "release_notes": "Ultiwrite Forensics 1.0.19 aligns MCP workflow prompt materiality values with the runtime schema (routine, material, critical), returns 404 JSON for unmatched /.well-known/* discovery paths, supports Antigravity Remote Agents OAuth alongside local Antigravity with RFC 7591 hardening, and tracks canonical provenance under ultiwrite/ultiwrite-forensics-plugins. All source-bound findings, spreadsheet cell comparisons, and dual PDF reports remain available."
       }
     }
   }
