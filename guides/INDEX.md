@@ -1,22 +1,22 @@
-# Ultiwrite Forensics distribution index 1.0.18
+# Ultiwrite Forensics distribution index 1.0.19
 
 One command: `npm run distribution:build`. Checksums: SHA256SUMS. Validation: `npm run distribution:validate`. Nothing here is submitted or listed.
 
 | Package | Path | SHA-256 |
 | --- | --- | --- |
-| openai | /downloads/ultiwrite-forensics/ultiwrite-forensics-openai-1.0.18.zip | b6d4a6c970a08f20e3f00b7298e91a1e1e28cd2d5f38789142530081184a6352 |
-| openai-portal | /downloads/ultiwrite-forensics/ultiwrite-forensics-openai-portal-1.0.18.zip | 1edac303a76833a53b78548920db64661b6b6110b4d0e856edb5a15754051f06 |
-| codex | /downloads/ultiwrite-forensics/ultiwrite-forensics-codex-1.0.18.zip | db33efde71625bb23578013dbd96f6233d25ca189defcefd7bb3e90680f3faf5 |
-| claude | /downloads/ultiwrite-forensics/ultiwrite-forensics-claude-1.0.18.zip | 8c672fdb70f683b5e8c0a6b7e9ecbb231e5d8c1960a5e9fe38c3615fc5446098 |
-| cursor | /downloads/ultiwrite-forensics/ultiwrite-forensics-cursor-1.0.18.zip | 79d8d4d039fb80450777dda09569f094a8c87d5b27b45dabc4043da90f7c810e |
-| grok-build | /downloads/ultiwrite-forensics/ultiwrite-forensics-grok-build-1.0.18.zip | 1b4d1dedb499e9ffb0a940c7a6702fec162742b2d63e6c060809a16ee0ae3db8 |
-| mcp-registry | /downloads/ultiwrite-forensics/ultiwrite-forensics-mcp-registry-1.0.18.zip | f85d3e55319209e6c01807de65c38186f9bd3a77626ae16288c170a38c83726c |
-| antigravity | /downloads/ultiwrite-forensics/ultiwrite-forensics-antigravity-1.0.18.zip | 10180768a3d7da3c325fd6b97181075cd1da0f9f32aab3923aaab6e6be68bf95 |
-| gemini-cli | /downloads/ultiwrite-forensics/ultiwrite-forensics-gemini-cli-1.0.18.zip | b7c5380aeea3e537c32ad4c56217006e652bce84fb148f5b04eaa775b0b83f33 |
-| microsoft-365 | /downloads/ultiwrite-forensics/ultiwrite-forensics-microsoft-365-1.0.18.zip | d053febf5319db148afac71ad35f9aca9aeee975f2c8aef70384daa406b2dcda |
-| sdk-typescript | /downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-typescript-1.0.18.zip | e483289a0e25b459f22ca8e714133c8818150c6235d3b66d85ade7047d8a983b |
-| sdk-python | /downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-python-1.0.18.zip | 0e457caf2ed5057efa84dbc5d28ffc22c942216c4f4a8dabec529a27dac74279 |
-| cli | /downloads/ultiwrite-forensics/ultiwrite-forensics-cli-1.0.18.zip | e8ee2eb2d6ce9d152345e1efb93d1ea2ea5d184989393a31d5ef20e80a203863 |
-| plugin-bundle | /downloads/ultiwrite-forensics/ultiwrite-forensics-plugin-bundle-1.0.18.zip | 041fda62e09cdd647a537bf49afa2f258bf90daa3206347566b77f53fd8d86b6 |
+| openai | /downloads/ultiwrite-forensics/ultiwrite-forensics-openai-1.0.19.zip | 60f7e10b8fb3a541756aab10dea5835f1fb9f1ead9b7f962a307c12bb0023201 |
+| openai-portal | /downloads/ultiwrite-forensics/ultiwrite-forensics-openai-portal-1.0.19.zip | 2f42c2f27dfc1f6dce9f76f23a86f9257d3716c2d3977fa19bd74498211fc3ad |
+| codex | /downloads/ultiwrite-forensics/ultiwrite-forensics-codex-1.0.19.zip | fb8288787bc51a22d863bd7e6b3993d5f6b9fa8ab9b376ca37b3aecec3e95faa |
+| claude | /downloads/ultiwrite-forensics/ultiwrite-forensics-claude-1.0.19.zip | 6b937dd15511df432bc9dff428ca0b3483117ef6d12cdd422e13eaa8a1481952 |
+| cursor | /downloads/ultiwrite-forensics/ultiwrite-forensics-cursor-1.0.19.zip | e45dbbeec37f2e72088e6e853d7a237679dc5a974c9adac1fe8c64bfd105b9dc |
+| grok-build | /downloads/ultiwrite-forensics/ultiwrite-forensics-grok-build-1.0.19.zip | 4d8e2a72cabf36aada4a6c0d74162251c815d8bf65370a25363bc412676ddcf0 |
+| mcp-registry | /downloads/ultiwrite-forensics/ultiwrite-forensics-mcp-registry-1.0.19.zip | 7d07d2d9a04ede1388a39f82c32eb16bed7ab83f9403762135b39e47d9542d3c |
+| antigravity | /downloads/ultiwrite-forensics/ultiwrite-forensics-antigravity-1.0.19.zip | 37311ff2fefd4de54f3932b37a6d68379fc2c110bc48f3ba28efa1051e840471 |
+| gemini-cli | /downloads/ultiwrite-forensics/ultiwrite-forensics-gemini-cli-1.0.19.zip | b6092f65aa2463713da5694faa817f032a960381efcbbd7968b09d691aaa0474 |
+| microsoft-365 | /downloads/ultiwrite-forensics/ultiwrite-forensics-microsoft-365-1.0.19.zip | 6e1f62651df4b448c3027a7361df0d3d04283801ea0cd6a6cd0f6f47f587a71f |
+| sdk-typescript | /downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-typescript-1.0.19.zip | fb9764783461a1cb3f47c0d292ea772eb2ca18a5543d2be3c625ca2406c9225f |
+| sdk-python | /downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-python-1.0.19.zip | 95f9ce6e10598edbe7f2bf33f1e8cbac7ffef415ade991400063e0be90569992 |
+| cli | /downloads/ultiwrite-forensics/ultiwrite-forensics-cli-1.0.19.zip | 13e898f38c9f881915662cc343845e1e6969d3e33f753c3089ff9bde89ec2359 |
+| plugin-bundle | /downloads/ultiwrite-forensics/ultiwrite-forensics-plugin-bundle-1.0.19.zip | 5970e484ae84e62235564afe8643d4777974a4cca92fad92be29e78c1b6a45d2 |
 
 ChatGPT review cases are inside the OpenAI ZIP (five positive, three negative). The Claude dossier is CLAUDE-DOSSIER.md inside the Claude ZIP. Cursor installs from mcp.json. Grok instructions are grok.md. The registry entry is server.json inside the mcp-registry ZIP.
