@@ -13,7 +13,7 @@ Connects Claude and Claude Code to your own Ultiwrite Forensics account at https
 Use the hosted connector above or `claude mcp add --transport http ultiwrite-forensics https://mcp.ultiwrite.co/mcp`. Install from the public plugin repository:
 
 ```bash
-claude plugin marketplace add dennis430/ultiwrite-forensics-plugins
+claude plugin marketplace add ultiwrite/ultiwrite-forensics-plugins
 claude plugin install ultiwrite-forensics@ultiwrite-forensics
 ```
 

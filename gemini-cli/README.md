@@ -11,7 +11,7 @@ Connects Gemini CLI to your own Ultiwrite Forensics account at https://ultiwrite
 ## Install
 
 ```bash
-gemini extensions install https://github.com/dennis430/ultiwrite-forensics-plugins
+gemini extensions install https://github.com/ultiwrite/ultiwrite-forensics-plugins
 # or directly:
 gemini mcp add --transport http ultiwrite-forensics https://mcp.ultiwrite.co/mcp
 ```

@@ -30,7 +30,7 @@ export async function validatePublic(directory) {
   assert.equal(identity.mcpUrl, 'https://mcp.ultiwrite.co/mcp');
   assert.equal(identity.oauth.issuer, 'https://mcp.ultiwrite.co');
   assert.equal(identity.oauth.resource, identity.mcpUrl);
-  assert.equal(identity.packages.publicRepository.name, 'dennis430/ultiwrite-forensics-plugins');
+  assert.equal(identity.packages.publicRepository.name, 'ultiwrite/ultiwrite-forensics-plugins');
   assert.equal(identity.packages.publicRepository.status, 'published');
   assert.equal(identity.capabilities.sharedEntitlements, false);
   assert.equal(identity.capabilities.businessDiligence, false);
@@ -38,7 +38,7 @@ export async function validatePublic(directory) {
   assert.equal(release.repository, identity.packages.publicRepository.name);
   assert.equal(release.version, identity.version);
   assert.match(release.source.revision, /^[a-f0-9]{40}$/);
-  assert.equal(release.source.repository, 'dennis430/ultiwrite-forensics');
+  assert.equal(release.source.repository, 'ultiwrite/ultiwrite-forensics');
   const actual = (await files(root)).filter((p) => p !== 'PUBLIC_RELEASE.json');
   assert.deepEqual(actual, Object.keys(release.files).sort(), 'Unexpected or missing public files');
   const forbidden = [/sk_(?:live|test)_[A-Za-z0-9]{12}/, /whsec_[A-Za-z0-9]{12}/, /ufm_(?:at|rt)_[A-Za-z0-9_-]{20}/, /ufk_[A-Za-z0-9_-]{20}/, /BEGIN [A-Z ]*PRIVATE KEY/, /(?:DATABASE_URL|ENGINE_MACHINE_SECRET|NEXTAUTH_SECRET)\s*=/];

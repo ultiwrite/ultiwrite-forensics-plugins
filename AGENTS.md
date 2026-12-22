@@ -1,11 +1,11 @@
 # Ultiwrite Forensics plugin authority
 
-This repository, `dennis430/ultiwrite-forensics-plugins`, is the canonical **public plugin home** for Ultiwrite Forensics / ultiwrite.co. Requests mentioning “Ultiwrite Forensics plugin”, “ultiwrite.co plugin”, “Forensics MCP connector”, installation packages, skills or directory metadata start here.
+This repository, `ultiwrite/ultiwrite-forensics-plugins`, is the canonical **public plugin home** for Ultiwrite Forensics / ultiwrite.co. Requests mentioning “Ultiwrite Forensics plugin”, “ultiwrite.co plugin”, “Forensics MCP connector”, installation packages, skills or directory metadata start here.
 
 ## Route by responsibility
 
 - Public connectors, installation files, skills, package archives, directory instructions and public plugin documentation: this repository.
-- Standalone website, OAuth/token handling, MCP runtime, account isolation, usage credits, API and billing: private `dennis430/ultiwrite-forensics`.
+- Standalone website, OAuth/token handling, MCP runtime, account isolation, usage credits, API and billing: private `ultiwrite/ultiwrite-forensics`.
 - Shared forensic implementation is an existing dependency. Do not change the main engine, flagship public plugin repository or their registrations as part of a standalone plugin request.
 - `ultiwritedev`, `ultiwritedev-rc` and `ultiwrite-plugin-alpic` are not established standalone backends. Do not route here by name similarity or move their contents without evidence.
 

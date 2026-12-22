@@ -1,6 +1,6 @@
 # MCP Registry entry
 
-Publish with `mcp-publisher` after verifying the `ultiwrite.co` namespace (DNS TXT on the apex, or HTTP at https://ultiwrite.co/.well-known/mcp-registry-auth served by this app from MCP_REGISTRY_AUTH):
+Active listing: `co.ultiwrite/forensics`. Republish updates with `mcp-publisher` after verifying the `ultiwrite.co` namespace (DNS TXT on the apex, or HTTP at https://ultiwrite.co/.well-known/mcp-registry-auth served by this app from MCP_REGISTRY_AUTH):
 
 ```bash
 mcp-publisher validate

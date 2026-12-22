@@ -12,6 +12,10 @@ Connects Google Antigravity to your own Ultiwrite Forensics account at https://u
 
 `agy plugin install ./ultiwrite-forensics` (validate first with `agy plugin validate --strict`).
 
+Both OAuth callbacks are allowlisted for dynamic client registration:
+- Local: `https://antigravity.google/oauth-callback`
+- Remote Agents: `https://antigravity.google.com/oauth/callback`
+
 Sign in on ultiwrite.co and approve the connection. Choose **Use a different account** there to connect another account. Manage or revoke connections at https://ultiwrite.co/developers#mcp-connections.
 
 ## Data sent

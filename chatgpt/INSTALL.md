@@ -7,19 +7,19 @@ Add the Streamable HTTP URL `https://mcp.ultiwrite.co/mcp` to your MCP client, c
 Claude Code:
 
 ```sh
-claude plugin marketplace add dennis430/ultiwrite-forensics-plugins
+claude plugin marketplace add ultiwrite/ultiwrite-forensics-plugins
 claude plugin install ultiwrite-forensics@ultiwrite-forensics
 ```
 
 Gemini CLI:
 
 ```sh
-gemini extensions install https://github.com/dennis430/ultiwrite-forensics-plugins
+gemini extensions install https://github.com/ultiwrite/ultiwrite-forensics-plugins
 ```
 
 Cursor reads the root `mcp.json`; Codex can use `config.toml.example` and `codex mcp login ultiwrite-forensics`. Only install one connector/plugin per workspace to avoid duplicate tools. Browser clients can use the remote URL directly; no npm package is required.
 
-Other host files are in `chatgpt/`, `codex/`, `claude/`, `cursor/`, `gemini-cli/`, `antigravity/`, `microsoft-365/` and `mcp-registry/`, `openai-portal/` and `grok-build/`. `release/manifest.json` indexes validated ZIPs. The combined ZIP is an offline handoff, not a host-specific submission format. Microsoft requires its portal OAuth reference. Publishing `server.json` to the MCP Registry requires proving ownership of ultiwrite.co and a separate publication instruction.
+Other host files are in `chatgpt/`, `codex/`, `claude/`, `cursor/`, `gemini-cli/`, `antigravity/`, `microsoft-365/` and `mcp-registry/`, `openai-portal/` and `grok-build/`. `release/manifest.json` indexes validated ZIPs. The combined ZIP is an offline handoff, not a host-specific submission format. Microsoft requires its portal OAuth reference. The Official MCP Registry listing `co.ultiwrite/forensics` is published; update it with `mcp-publisher` after proving ownership of ultiwrite.co.
 
 Meta Muse Code uses [muse-code/settings.json.example](muse-code/settings.json.example) merged into `~/.config/muse/settings.json` with `schema_version: 1`, then `muse mcp login ultiwrite-forensics` and `/mcp` to inspect the inventory. Its `streamable_http` client configuration is separate from the [Meta Muse Connector Platform submission packet](META-MUSE-REVIEW.md). The consumer platform requires read-only OAuth choice, per-use approval for sensitive writes, current privacy/business intake, protected reviewer credentials and genuine QA; an installed coding-client connection does not establish directory acceptance.
 
