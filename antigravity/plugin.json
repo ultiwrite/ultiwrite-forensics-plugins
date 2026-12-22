@@ -3,7 +3,7 @@
   "name": "ultiwrite-forensics",
   "displayName": "Ultiwrite Forensics",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "logo": "assets/logo.png",
   "author": {
     "name": "DWS Offshore Fund",
