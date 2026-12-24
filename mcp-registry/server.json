@@ -3,15 +3,15 @@
   "name": "co.ultiwrite/forensics",
   "title": "Ultiwrite Forensics",
   "description": "Document forensics and metadata analysis with temporary processing.",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "repository": {
     "url": "https://github.com/ultiwrite/ultiwrite-forensics-plugins",
     "source": "github"
   },
-  "websiteUrl": "https://ultiwrite.co",
+  "websiteUrl": "https://ultiwrite.tech",
   "icons": [
     {
-      "src": "https://ultiwrite.co/branding/ultiwrite-logo.png",
+      "src": "https://ultiwrite.tech/branding/ultiwrite-logo.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

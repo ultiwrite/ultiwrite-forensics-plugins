@@ -1,7 +1,7 @@
 {
   "name": "Ultiwrite Forensics",
   "slug": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "shortDescription": "Document forensics. Metadata analysis. No permanent document retention.",
   "description": "Examine an original PDF, Office file, RTF, image, or supported ZIP for construction, typography, layout, metadata and retained editing evidence. Decision profiles for invoice/AP, contract/diligence, and pre-sharing assurance turn the same source-bound evidence into a focused question, consequence, credible alternatives, and ranked next-evidence requests without starting a broader business investigation. Each completed examination returns source-bound findings, a Document Forensics Report PDF, a separate Metadata Analytics Report PDF, a structured export, and an artifact manifest. No permanent document retention: your files are processed temporarily and automatically deleted; there is no permanent archive of your documents or reports.",
   "positioning": "Document Forensics & Metadata Intelligence",
@@ -19,9 +19,9 @@
     "temporary processing"
   ],
   "publisher": "DWS Offshore Fund",
-  "website": "https://ultiwrite.co",
+  "website": "https://ultiwrite.tech",
   "mcpUrl": "https://mcp.ultiwrite.co/mcp",
-  "apiBaseUrl": "https://ultiwrite.co/api/v1",
+  "apiBaseUrl": "https://ultiwrite.tech/api/v1",
   "authentication": {
     "type": "OAuth 2.1",
     "pkce": "S256",
@@ -33,11 +33,11 @@
       "forensics:delete"
     ]
   },
-  "privacyUrl": "https://ultiwrite.co/privacy",
-  "termsUrl": "https://ultiwrite.co/terms",
-  "supportUrl": "https://ultiwrite.co/support",
+  "privacyUrl": "https://ultiwrite.tech/privacy",
+  "termsUrl": "https://ultiwrite.tech/terms",
+  "supportUrl": "https://ultiwrite.tech/support",
   "supportContact": "support@dwsoffshorepartners.com",
-  "icon": "https://ultiwrite.co/branding/ultiwrite-logo.png",
-  "installationGuide": "https://ultiwrite.co/docs/mcp",
+  "icon": "https://ultiwrite.tech/branding/ultiwrite-logo.png",
+  "installationGuide": "https://ultiwrite.tech/docs/mcp",
   "publicationStatus": "prepared_not_submitted"
 }

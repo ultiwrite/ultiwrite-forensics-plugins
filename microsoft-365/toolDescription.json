@@ -37,7 +37,7 @@
     {
       "name": "ultiwrite_forensics_upload_link_create",
       "title": "Create a secure browser upload link",
-      "description": "Use when the user wants to examine a document but your client cannot send the file's contents. Returns a signed ultiwrite.co upload link, valid for 60 minutes, that works only for the connected account. Give the user the exact uploadUrl, keep the returned handoffId, and after the user uploads call ultiwrite_forensics_analysis_status with that handoffId. Choose a decision profile/materiality to shape the saved interpretation and ranked follow-up without changing detector execution or accounting. externalChecks is off by default; set it only with explicit user opt-in. The signed link fixes these choices. Creating the link does not use an analysis unit; the browser upload uses one.",
+      "description": "Use when the user wants to examine a document but your client cannot send the file's contents. Returns a signed ultiwrite.tech upload link, valid for 60 minutes, that works only for the connected account. Give the user the exact uploadUrl, keep the returned handoffId, and after the user uploads call ultiwrite_forensics_analysis_status with that handoffId. Choose a decision profile/materiality to shape the saved interpretation and ranked follow-up without changing detector execution or accounting. externalChecks is off by default; set it only with explicit user opt-in. The signed link fixes these choices. Creating the link does not use an analysis unit; the browser upload uses one.",
       "inputSchema": {
         "type": "object",
         "additionalProperties": false,

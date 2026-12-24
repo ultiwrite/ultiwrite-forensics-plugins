@@ -7,11 +7,11 @@
   "description": "Examine an authorized original PDF, Office file, RTF, image or supported ZIP through the Ultiwrite Forensics remote MCP service. Check live capabilities and allowance first. Each successful examination returns source-bound findings, a Document Forensics Report PDF, a separate Metadata Analytics Report PDF, structured export and expiring artifact manifest. Signup is free; examinations use this product's allowance. If a Cline attachment is not accessible to the service, use the first-party secure browser upload handoff. Findings are evidence for review, not an authenticity guarantee.",
   "author": {
     "name": "DWS Offshore Fund",
-    "url": "https://ultiwrite.co"
+    "url": "https://ultiwrite.tech"
   },
-  "homepage": "https://ultiwrite.co",
+  "homepage": "https://ultiwrite.tech",
   "repo": "https://github.com/ultiwrite/ultiwrite-forensics-plugins",
-  "icon": "https://ultiwrite.co/branding/ultiwrite-logo.png",
+  "icon": "https://ultiwrite.tech/branding/ultiwrite-logo.png",
   "tags": [
     "productivity",
     "research",

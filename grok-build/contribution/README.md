@@ -17,6 +17,6 @@ python3 scripts/generate-plugin-index.py --check
 
 Commit both the catalog and generated `.grok-plugin/plugin-index.json`; obtain Dennis's explicit submission authorization before opening the upstream marketplace PR. Full-catalog regeneration fetches every listed source and can expose unrelated upstream availability failures.
 
-Ownership: DWS Offshore Fund publishes Ultiwrite Forensics at https://ultiwrite.co. The public plugin repository is organization-owned at `ultiwrite/ultiwrite-forensics-plugins`; owner contact is dennisl@ultiwrite.co. Dennis must supply any required brand/domain ownership proof and resolve reviewer requirements.
+Ownership: DWS Offshore Fund publishes Ultiwrite Forensics at https://ultiwrite.tech. The public plugin repository is organization-owned at `ultiwrite/ultiwrite-forensics-plugins`; owner contact is dennisl@ultiwrite.co. Dennis must supply any required brand/domain ownership proof and resolve reviewer requirements.
 
 This GitHub marketplace contribution is separate from https://x.ai/bot/marketplace/submit-a-plugin, which currently covers Grok Bot and Cursor and marks consumer Grok coming soon. No native test, submission, acceptance or publication is claimed.

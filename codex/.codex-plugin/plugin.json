@@ -1,12 +1,12 @@
 {
   "name": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
   "author": {
     "name": "DWS Offshore Fund",
-    "url": "https://ultiwrite.co"
+    "url": "https://ultiwrite.tech"
   },
-  "homepage": "https://ultiwrite.co",
+  "homepage": "https://ultiwrite.tech",
   "license": "Proprietary",
   "mcpServers": "./.mcp.json",
   "interface": {
@@ -16,8 +16,8 @@
     "capabilities": [],
     "composerIcon": "./assets/composer-icon.png",
     "logo": "./assets/logo.png",
-    "websiteURL": "https://ultiwrite.co",
-    "privacyPolicyURL": "https://ultiwrite.co/privacy",
-    "termsOfServiceURL": "https://ultiwrite.co/terms"
+    "websiteURL": "https://ultiwrite.tech",
+    "privacyPolicyURL": "https://ultiwrite.tech/privacy",
+    "termsOfServiceURL": "https://ultiwrite.tech/terms"
   }
 }

@@ -24,9 +24,14 @@ export async function validatePublic(directory) {
   const root = resolve(directory);
   const json = async (path) => JSON.parse(await readFile(join(root, path), 'utf8'));
   const identity = await json('identity.json');
+  assert.match(identity.version, /^\d+\.\d+\.\d+$/);
+  const [major, minor, patch] = identity.version.split('.').map(Number);
+  const atLeastPatch = (minimum) => major > 1 || (major === 1 && (minor > 0 || patch >= minimum));
   assert.equal(identity.displayName, 'Ultiwrite Forensics');
   assert.equal(identity.slug, 'ultiwrite-forensics');
-  assert.equal(identity.homepage, 'https://ultiwrite.co');
+  // Releases <=1.0.21 served the standalone website on ultiwrite.co; 1.0.22+ serves on ultiwrite.tech
+  // after ultiwrite.co moved to the canonical flagship Ultiwrite surface.
+  assert.equal(identity.homepage, atLeastPatch(22) ? 'https://ultiwrite.tech' : 'https://ultiwrite.co');
   assert.equal(identity.mcpUrl, 'https://mcp.ultiwrite.co/mcp');
   assert.equal(identity.oauth.issuer, 'https://mcp.ultiwrite.co');
   assert.equal(identity.oauth.resource, identity.mcpUrl);
@@ -75,10 +80,9 @@ export async function validatePublic(directory) {
   }
   // The publisher uses this validator on the previous public release before updating it.
   // Enterprise profiles became mandatory in 1.0.9; preserve validation of immutable older trees.
-  const [major, minor, patch] = identity.version.split('.').map(Number);
-  const requiresProfile = major > 1 || (major === 1 && (minor > 0 || (minor === 0 && patch >= 9)));
+  const requiresProfile = atLeastPatch(9);
   const profile = requiresProfile ? await json('connection-profile.json') : null;
-  const requiresMeta = major > 1 || (major === 1 && (minor > 0 || (minor === 0 && patch >= 10)));
+  const requiresMeta = atLeastPatch(10);
   let museSettings = null, metaReview = null;
   if (profile) {
   assert.equal(profile.format, 'ultiwrite-forensics-connection-profile');

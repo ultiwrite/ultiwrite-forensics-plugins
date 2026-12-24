@@ -1,8 +1,8 @@
 # Ultiwrite Forensics plugins
 
-The public connector repository for **Ultiwrite Forensics**, the document-forensics and metadata product at [ultiwrite.co](https://ultiwrite.co).
+The public connector repository for **Ultiwrite Forensics**, the document-forensics and metadata product at [ultiwrite.tech](https://ultiwrite.tech).
 
-**MCP endpoint:** `https://mcp.ultiwrite.co/mcp` · **Connector package version:** 1.0.20
+**MCP endpoint:** `https://mcp.ultiwrite.co/mcp` · **Connector package version:** 1.0.22
 
 Connect with OAuth using your own Ultiwrite Forensics account. Connecting grants no analysis units; examinations use this product's balance. The separate Ultiwrite business-diligence product and its registrations remain independent.
 
@@ -20,8 +20,8 @@ Connect with OAuth using your own Ultiwrite Forensics account. Connecting grants
 | Google Antigravity | [Native layout](antigravity/) (local and Remote Agents OAuth callbacks supported) |
 | Meta Muse | [Official connector review packet](META-MUSE-REVIEW.md) and [native Muse Code settings](muse-code/) |
 | Grok Bot | [Platform readiness and prepared integration packet](PLATFORM-COMPATIBILITY.md) |
-| REST clients | Download the [CLI](release/ultiwrite-forensics-cli-1.0.20.zip), [TypeScript SDK](release/ultiwrite-forensics-sdk-typescript-1.0.20.zip), or [Python SDK](release/ultiwrite-forensics-sdk-python-1.0.20.zip). Create a product API key in [Developers](https://ultiwrite.co/developers). |
-| Other clients | [Installation guide](INSTALL.md) and [MCP documentation](https://ultiwrite.co/docs/mcp) |
+| REST clients | Download the [CLI](release/ultiwrite-forensics-cli-1.0.22.zip), [TypeScript SDK](release/ultiwrite-forensics-sdk-typescript-1.0.22.zip), or [Python SDK](release/ultiwrite-forensics-sdk-python-1.0.22.zip). Create a product API key in [Developers](https://ultiwrite.tech/developers). |
+| Other clients | [Installation guide](INSTALL.md) and [MCP documentation](https://ultiwrite.tech/docs/mcp) |
 
 The Claude marketplace and root Cursor/Codex/Gemini manifests are installable repository layouts. The [release folder](release/) contains per-platform packages, a separate OpenAI portal overlay, a Grok Build contribution and an offline handoff bundle and SHA-256 checksums. Microsoft 365 requires a portal-issued OAuth reference before submission. A public GitHub repository is **not** evidence of marketplace listing, native-host acceptance or a new backend deployment. The connector version and the running server version can differ.
 
@@ -35,10 +35,10 @@ Submit an authorized original, follow its status, read document findings and met
 
 ## Development and repository routing
 
-When the request says **“Ultiwrite Forensics plugin”**, **“ultiwrite.co plugin”** or **“Forensics connector”**, start here. Read [AGENTS.md](AGENTS.md) and [REPOSITORIES.md](REPOSITORIES.md).
+When the request says **“Ultiwrite Forensics plugin”**, **“ultiwrite.tech plugin”** or **“Forensics connector”**, start here. Read [AGENTS.md](AGENTS.md) and [REPOSITORIES.md](REPOSITORIES.md).
 
 This is a thin public distribution. Its checked export comes from the private standalone app's `distribution/` source and real tool registry; engine algorithms, account data, billing credentials and application source do not belong here. To change generated connectors, make the source change there and run the documented export/publish command; do not maintain a second set of identity strings.
 
 Run `node scripts/validate.mjs` and `node --test scripts/validate.test.mjs`. The [provenance manifest](PUBLIC_RELEASE.json) records the exact source revision and every managed file hash.
 
-[Website](https://ultiwrite.co) · [MCP setup](https://ultiwrite.co/docs/mcp) · [API](https://ultiwrite.co/docs) · [Privacy](https://ultiwrite.co/privacy) · [Retention](https://ultiwrite.co/data-retention) · [Terms](https://ultiwrite.co/terms) · [Support](https://ultiwrite.co/support)
+[Website](https://ultiwrite.tech) · [MCP setup](https://ultiwrite.tech/docs/mcp) · [API](https://ultiwrite.tech/docs) · [Privacy](https://ultiwrite.tech/privacy) · [Retention](https://ultiwrite.tech/data-retention) · [Terms](https://ultiwrite.tech/terms) · [Support](https://ultiwrite.tech/support)

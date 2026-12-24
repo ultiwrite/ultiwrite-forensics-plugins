@@ -4,14 +4,14 @@
   "displayName": "Ultiwrite Forensics",
   "name": "ultiwrite-forensics",
   "slug": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "publisher": "DWS Offshore Fund",
   "positioning": "Document Forensics & Metadata Intelligence",
   "description": "Examine an original PDF, Office file, RTF, image, or supported ZIP for construction, typography, layout, metadata and retained editing evidence. Decision profiles for invoice/AP, contract/diligence, and pre-sharing assurance turn the same source-bound evidence into a focused question, consequence, credible alternatives, and ranked next-evidence requests without starting a broader business investigation. Each completed examination returns source-bound findings, a Document Forensics Report PDF, a separate Metadata Analytics Report PDF, a structured export, and an artifact manifest. No permanent document retention: your files are processed temporarily and automatically deleted; there is no permanent archive of your documents or reports.",
   "shortDescription": "Document forensics. Metadata analysis. No permanent document retention.",
-  "homepage": "https://ultiwrite.co",
+  "homepage": "https://ultiwrite.tech",
   "mcpUrl": "https://mcp.ultiwrite.co/mcp",
-  "apiBaseUrl": "https://ultiwrite.co/api/v1",
+  "apiBaseUrl": "https://ultiwrite.tech/api/v1",
   "mcpRegistryName": "co.ultiwrite/forensics",
   "toolPrefix": "ultiwrite_forensics_",
   "oauth": {
@@ -46,7 +46,7 @@
     "composerIcon": "distribution/assets/composer-icon.png",
     "colorIcon": "distribution/assets/color-192.png",
     "outlineIcon": "distribution/assets/outline-32.png",
-    "publicIcon": "https://ultiwrite.co/branding/ultiwrite-logo.png"
+    "publicIcon": "https://ultiwrite.tech/branding/ultiwrite-logo.png"
   },
   "capabilities": {
     "documentForensics": true,
@@ -76,15 +76,15 @@
     "reportMaxHours": 24
   },
   "urls": {
-    "privacy": "https://ultiwrite.co/privacy",
-    "dataRetention": "https://ultiwrite.co/data-retention",
-    "security": "https://ultiwrite.co/security",
-    "terms": "https://ultiwrite.co/terms",
-    "support": "https://ultiwrite.co/support",
-    "mcpDocs": "https://ultiwrite.co/docs/mcp",
-    "apiDocs": "https://ultiwrite.co/docs",
-    "pricing": "https://ultiwrite.co/pricing",
-    "icon": "https://ultiwrite.co/branding/ultiwrite-logo.png"
+    "privacy": "https://ultiwrite.tech/privacy",
+    "dataRetention": "https://ultiwrite.tech/data-retention",
+    "security": "https://ultiwrite.tech/security",
+    "terms": "https://ultiwrite.tech/terms",
+    "support": "https://ultiwrite.tech/support",
+    "mcpDocs": "https://ultiwrite.tech/docs/mcp",
+    "apiDocs": "https://ultiwrite.tech/docs",
+    "pricing": "https://ultiwrite.tech/pricing",
+    "icon": "https://ultiwrite.tech/branding/ultiwrite-logo.png"
   },
   "contacts": {
     "support": "support@dwsoffshorepartners.com",

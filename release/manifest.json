@@ -1,104 +1,104 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "generatedFrom": "distribution/ + lib/mcp/tools.ts",
   "packages": {
     "openai": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-openai-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "760ed869a5948689fdfd476b6f87a64ec06a60df920064dce5a34644d9b9fd01",
-      "bytes": 73072,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-openai-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "54de21c3290a4678d90d1b8a4fd6e528dc1e9a418117b53242acf31d9504f7ba",
+      "bytes": 73095,
       "status": "prepared_not_submitted"
     },
     "openai-portal": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-openai-portal-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "e34d7fc5aa1557776977f9cf8d5af40c5edce10485797ef8684d1646e7381e38",
-      "bytes": 73137,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-openai-portal-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "eba13b3a1164aa952b0c919a3647818e0bb64e980ad6bf39e03e07e3012c9ff5",
+      "bytes": 73158,
       "status": "prepared_not_submitted"
     },
     "codex": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-codex-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "dcd15244847e3f49771372a57a1b6370ad402c7e8952642747b0b5da60c9021e",
-      "bytes": 73964,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-codex-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "dde5ce68257bf50b0cedd6c9b9c6e3f3b3bd29da8bac0c23cad98a9fd809294f",
+      "bytes": 73988,
       "status": "prepared_not_submitted"
     },
     "claude": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-claude-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "8e0f451a7550491c4b8693c5dd7c3eced948da0dcc1aa096d870d86296d4ac87",
-      "bytes": 68534,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-claude-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "aa6ffd5888d0292563dd86a6253b0de7016bbc808ce68e1ceee3246cf89bd077",
+      "bytes": 68588,
       "status": "prepared_not_submitted"
     },
     "cursor": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-cursor-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "83bf122f620420d8a508effad05182c5448203843033c445e0fd5ad14f7a7c7c",
-      "bytes": 65271,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-cursor-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "aa4a2272e77a86ded25c0c27dd28dea16ad351c7b455963e0e7a445a8c032615",
+      "bytes": 65314,
       "status": "prepared_not_submitted"
     },
     "grok-build": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-grok-build-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "a59c2f7c8dd28dd38d2715cb6c03e40536aeca165b6fcad77ff2ffef9ea59e25",
-      "bytes": 67489,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-grok-build-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "b3d18e63710e1eec4c0e937c79d50e4695b26459605f82ac3a11a68c7bc297d3",
+      "bytes": 67542,
       "status": "prepared_not_submitted"
     },
     "mcp-registry": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-mcp-registry-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "eea25fa32d2a9544a5ad9cdd11463c2fa36bb3b9b9bac7ffe9d84c21b95a852e",
-      "bytes": 32685,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-mcp-registry-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "ae476bd13c51d566ba6a9715d4131dfc011b3fc1d6a33a86251239f3ef920260",
+      "bytes": 32718,
       "status": "prepared_not_submitted"
     },
     "antigravity": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-antigravity-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "8544bf8c32a14fee004b9e9b0234ce3041a3905339351a517587a7f8a3073e1a",
-      "bytes": 65357,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-antigravity-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "332dc275eaacc22b8b54c21d0c79cf19db15b6a287f1ed071480bb69c5f53168",
+      "bytes": 65400,
       "status": "prepared_not_submitted"
     },
     "gemini-cli": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-gemini-cli-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "9bb4c7ff6629894c61edf83644df5361dcbcd45f05a2d9a92d184e74bd5038b5",
-      "bytes": 39883,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-gemini-cli-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "9ddd49592a54f382e46ce669e8b3449de880b285ece7b6112c2bca5e598f704c",
+      "bytes": 39923,
       "status": "prepared_not_submitted"
     },
     "microsoft-365": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-microsoft-365-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "43db77423a9b7899e86f12b09fd95525c4681d315caf8aefdd178a052c6c5ad0",
-      "bytes": 42357,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-microsoft-365-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "8cd7e5e2434b6a9f1b29a88e6aef663430a7a27931710ddc5d416469be14e43f",
+      "bytes": 42393,
       "status": "prepared_not_submitted"
     },
     "sdk-typescript": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-typescript-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "b07f6a54a27d108d0033c673ec5c52987413b947642edc15b28be0e25d8db523",
-      "bytes": 42216,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-typescript-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "ed068e2e4f3db9e3fe0b0d19408a495732b192a3c4b04b24172cde0b51a8f117",
+      "bytes": 42251,
       "status": "prepared_not_submitted"
     },
     "sdk-python": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-python-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "b574ec3d38c651f78c24de4125f332daa3a19e4df312f21acf9ee370e0e1bcea",
-      "bytes": 41519,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-sdk-python-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "680d8f53e1689e79ef919562a3a8631a470e8ca3343beefc04a015271d0ab1ba",
+      "bytes": 41553,
       "status": "prepared_not_submitted"
     },
     "cli": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-cli-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "2de53fe5f5029d075d4c2c4b2a7eb87259ea7ff8c067bb6440056615c53d0494",
-      "bytes": 44496,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-cli-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "08acc271a1697d4630e34266be2e62493cfefbef08c34e1add16217a5e359b11",
+      "bytes": 44531,
       "status": "prepared_not_submitted"
     },
     "plugin-bundle": {
-      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-plugin-bundle-1.0.20.zip",
-      "version": "1.0.20",
-      "sha256": "ce3638aa107ccd7c9dddb3adca127b24839d4b135d373829e99d7ea7c99eac39",
-      "bytes": 797309,
+      "file": "/downloads/ultiwrite-forensics/ultiwrite-forensics-plugin-bundle-1.0.22.zip",
+      "version": "1.0.22",
+      "sha256": "ec52990a4c52e4b9c424f4b2a403c7685568570759923bee752d9ed17917760b",
+      "bytes": 797824,
       "status": "prepared_not_submitted"
     }
   }
