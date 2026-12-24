@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
   "author": {
     "name": "DWS Offshore Fund",
-    "url": "https://ultiwrite.co"
+    "url": "https://ultiwrite.tech"
   },
-  "homepage": "https://ultiwrite.co",
+  "homepage": "https://ultiwrite.tech",
   "license": "Proprietary",
   "extensions": {
     "com.openai": {
@@ -18,10 +18,10 @@
         "developerName": "DWS Offshore Fund",
         "category": "Productivity",
         "capabilities": [],
-        "websiteURL": "https://ultiwrite.co",
-        "supportURL": "https://ultiwrite.co/support",
-        "privacyPolicyURL": "https://ultiwrite.co/privacy",
-        "termsOfServiceURL": "https://ultiwrite.co/terms",
+        "websiteURL": "https://ultiwrite.tech",
+        "supportURL": "https://ultiwrite.tech/support",
+        "privacyPolicyURL": "https://ultiwrite.tech/privacy",
+        "termsOfServiceURL": "https://ultiwrite.tech/terms",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/composer-icon.png",
         "logoDark": "./assets/logo.png",
@@ -78,7 +78,7 @@
         }
       },
       "publication": {
-        "release_notes": "Ultiwrite Forensics 1.0.20 adds 10 investigative MCP workflow prompts with aligned materiality values (routine, material, critical), structured outputSchema definitions across all 10 tools, interactive MCP Apps HTML workspaces for findings and capabilities, MCP resources and templates, OAuth DCR rate limiting and RFC 7591 metadata hardening, the machine-readable 15-host platform compatibility matrix (/.well-known/platform-compatibility.json), 7 real-engine synthetic differentiation samples, 404 JSON for unmatched /.well-known/* paths, and deep ZIP provenance checks under ultiwrite/ultiwrite-forensics-plugins."
+        "release_notes": "Ultiwrite Forensics 1.0.22 completes the canonical ultiwrite.tech website/OAuth/API cutover while preserving https://mcp.ultiwrite.co/mcp and Official MCP Registry co.ultiwrite/forensics, restores OAuth authorization routing to https://ultiwrite.tech/oauth/authorize, ships JSON 405 handlers, 10-workflow promptContract validation, machine-readable canonical commercial checkout guidance, 4-class organic adoption funnel telemetry, 10 real-engine differentiation samples with deterministic plain-text observability checks, and deep ZIP provenance checks under ultiwrite/ultiwrite-forensics-plugins."
       }
     }
   }

@@ -6,13 +6,13 @@ Examine an original PDF, Office file, RTF, image, or supported ZIP for construct
 
 ## What it does
 
-Connects ChatGPT to your own Ultiwrite Forensics account at https://ultiwrite.co through the remote MCP server `https://mcp.ultiwrite.co/mcp`. You can submit one authorized original per examination (PDF, Office, RTF, images or one ZIP of those, up to 48 MiB via browser upload or app attachment retrieval; inline tool payloads stay limited to 3 MiB), optionally compare an earlier PDF when live capabilities admit it, choose a general, invoice/AP, contract/diligence, or pre-sharing decision profile, follow status, read source-bound findings and decision consequences, and download both the Document Forensics Report PDF and the separate Metadata Analytics Report PDF, structured export and artifact manifest.
+Connects ChatGPT to your own Ultiwrite Forensics account at https://ultiwrite.tech through the remote MCP server `https://mcp.ultiwrite.co/mcp`. You can submit one authorized original per examination (PDF, Office, RTF, images or one ZIP of those, up to 48 MiB via browser upload or app attachment retrieval; inline tool payloads stay limited to 3 MiB), optionally compare an earlier PDF when live capabilities admit it, choose a general, invoice/AP, contract/diligence, or pre-sharing decision profile, follow status, read source-bound findings and decision consequences, and download both the Document Forensics Report PDF and the separate Metadata Analytics Report PDF, structured export and artifact manifest.
 
 ## Install
 
 Upload this ZIP at https://platform.openai.com/plugins (organization owner or Apps Management Write). Until the listing is published, a workspace with developer mode can add the server URL as a custom app with OAuth.
 
-Sign in on ultiwrite.co and approve the connection. Choose **Use a different account** there to connect another account. Manage or revoke connections at https://ultiwrite.co/developers#mcp-connections.
+Sign in on ultiwrite.tech and approve the connection. Choose **Use a different account** there to connect another account. Manage or revoke connections at https://ultiwrite.tech/developers#mcp-connections.
 
 ## Data sent
 
@@ -26,10 +26,10 @@ Findings are evidence to assess, not an authenticity certificate or fraud verdic
 
 ## Links
 
-- Setup guide: https://ultiwrite.co/docs/mcp
-- Data retention: https://ultiwrite.co/data-retention
-- Privacy: https://ultiwrite.co/privacy
-- Terms: https://ultiwrite.co/terms
+- Setup guide: https://ultiwrite.tech/docs/mcp
+- Data retention: https://ultiwrite.tech/data-retention
+- Privacy: https://ultiwrite.tech/privacy
+- Terms: https://ultiwrite.tech/terms
 - Support: support@dwsoffshorepartners.com
 
 Publisher: DWS Offshore Fund. Ultiwrite Forensics is separate from the main Ultiwrite platform (dwsoffshorepartners.com); accounts, balances and connections are not shared.

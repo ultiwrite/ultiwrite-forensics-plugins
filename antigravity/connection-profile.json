@@ -3,9 +3,9 @@
   "formatVersion": 1,
   "purpose": "Product-owned planning profile; not an official manifest for an unverified host.",
   "product": "ultiwrite-forensics",
-  "version": "1.0.20",
+  "version": "1.0.22",
   "displayName": "Ultiwrite Forensics",
-  "homepage": "https://ultiwrite.co",
+  "homepage": "https://ultiwrite.tech",
   "endpoint": "https://mcp.ultiwrite.co/mcp",
   "transport": "streamable-http",
   "authentication": {
@@ -21,8 +21,8 @@
     ]
   },
   "api": {
-    "baseUrl": "https://ultiwrite.co/api/v1",
-    "documentation": "https://ultiwrite.co/docs",
+    "baseUrl": "https://ultiwrite.tech/api/v1",
+    "documentation": "https://ultiwrite.tech/docs",
     "credentials": "separate_customer_api_key_not_mcp_oauth_token"
   },
   "tools": [
@@ -128,10 +128,10 @@
     }
   ],
   "policy": {
-    "privacy": "https://ultiwrite.co/privacy",
-    "terms": "https://ultiwrite.co/terms",
-    "retention": "https://ultiwrite.co/data-retention",
-    "support": "https://ultiwrite.co/support"
+    "privacy": "https://ultiwrite.tech/privacy",
+    "terms": "https://ultiwrite.tech/terms",
+    "retention": "https://ultiwrite.tech/data-retention",
+    "support": "https://ultiwrite.tech/support"
   },
   "capabilitiesSource": "ultiwrite_forensics_capabilities_get",
   "acceptance": "prepared_not_native_host_verified"

@@ -1,9 +1,15 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.20",
-  "manifestSha256": "dd8def223c3576a62f5fe1a862b60a844921676b2b3ddab180b32514a5a08f3a",
-  "validatedAt": "2026-12-22T16:25:07.791Z",
+  "version": "1.0.22",
+  "manifestSha256": "c40d762e9a95a921bb9d7a40268640eb27a814f6215ae6abc035a7cad79bdc79",
+  "validatedAt": "2026-12-24T22:59:07.036Z",
   "results": {
+    "prompt-contract": {
+      "checks": {
+        "prompts (10) and skills (8) match TOOL_INDEX & schemas": "pass"
+      },
+      "ok": true
+    },
     "openai": {
       "checks": {
         "schema:plugin.json": "pass",

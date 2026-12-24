@@ -1,12 +1,12 @@
 # Meta Muse Connector Platform review packet
 
-Prepared for Ultiwrite Forensics 1.0.20 against the official [Meta Muse Connector Platform](https://platform.muse.ai/) and [connector guidelines](https://platform.muse.ai/docs), retrieved November 13, 2026. Meta's [Connect recap](https://developers.meta.com/blog/meta-connect-recap/) links the Muse platform. This identifies the actual program; it is separate from the native [Muse Code MCP setup](muse-code/README.md).
+Prepared for Ultiwrite Forensics 1.0.22 against the official [Meta Muse Connector Platform](https://platform.muse.ai/) and [connector guidelines](https://platform.muse.ai/docs), retrieved November 13, 2026. Meta's [Connect recap](https://developers.meta.com/blog/meta-connect-recap/) links the Muse platform. This identifies the actual program; it is separate from the native [Muse Code MCP setup](muse-code/README.md).
 
 Status: prepared documentation and tool-classification proposal. No portal submission, business verification, reviewer-account provisioning, native Muse invocation or approval is claimed. The public connector endpoint is `https://mcp.ultiwrite.co/mcp`. The current runtime's capability tool determines operational availability.
 
 ## Overview and complete task scope
 
-**Publisher:** DWS Offshore Fund. **Product:** Ultiwrite Forensics, https://ultiwrite.co. **Public source:** https://github.com/ultiwrite/ultiwrite-forensics-plugins. **Support:** support@dwsoffshorepartners.com.
+**Publisher:** DWS Offshore Fund. **Product:** Ultiwrite Forensics, https://ultiwrite.tech. **Public source:** https://github.com/ultiwrite/ultiwrite-forensics-plugins. **Support:** support@dwsoffshorepartners.com.
 
 Intended users are analysts examining originals they are authorized to process. Compared with browsing public pages, the connector exposes private account/examination state, source-bound findings, metadata, coverage and downloadable deliverables, with stable retries and explicit failure recovery. It is not a public-page wrapper or general business-investigation connector.
 
@@ -48,7 +48,7 @@ The official tool-annotation portal feature was marked coming soon when these gu
 
 ## Data-processing questionnaire draft
 
-Review these answers against the deployed environment and current [privacy](https://ultiwrite.co/privacy), [retention](https://ultiwrite.co/data-retention), [security](https://ultiwrite.co/security) and [terms](https://ultiwrite.co/terms) before submitting. Do not invent processor attestations, data regions, certification or contractual commitments.
+Review these answers against the deployed environment and current [privacy](https://ultiwrite.tech/privacy), [retention](https://ultiwrite.tech/data-retention), [security](https://ultiwrite.tech/security) and [terms](https://ultiwrite.tech/terms) before submitting. Do not invent processor attestations, data regions, certification or contractual commitments.
 
 | Requested disclosure | Product evidence and answer to verify |
 |---|---|

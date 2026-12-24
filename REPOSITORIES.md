@@ -2,8 +2,8 @@
 
 | User reference / responsibility | Repository | Rule |
 |---|---|---|
-| Ultiwrite Forensics plugin, ultiwrite.co plugin, Forensics connector | [ultiwrite-forensics-plugins](https://github.com/ultiwrite/ultiwrite-forensics-plugins) | Public plugin entry point: manifests, install layouts, skills, archives and guides |
-| ultiwrite.co website, Forensics OAuth/MCP backend, accounts, billing and API | [ultiwrite-forensics](https://github.com/ultiwrite/ultiwrite-forensics) (private) | Standalone app; owns source generation and runtime/tool-contract changes |
+| Ultiwrite Forensics plugin, ultiwrite.tech plugin, Forensics connector | [ultiwrite-forensics-plugins](https://github.com/ultiwrite/ultiwrite-forensics-plugins) | Public plugin entry point: manifests, install layouts, skills, archives and guides |
+| ultiwrite.tech website, Forensics OAuth/MCP backend, accounts, billing and API | [ultiwrite-forensics](https://github.com/ultiwrite/ultiwrite-forensics) (private) | Standalone app; owns source generation and runtime/tool-contract changes |
 | Main Ultiwrite engine or its public plugins | Existing flagship repositories | Distinct product; leave untouched during Forensics-only work |
 | ultiwritedev | Empty development placeholder at inspection | No standalone application to move |
 | ultiwritedev-rc | Historical v0 merchant-underwriting website prototype | Its content identifies the flagship; no standalone code moved |
