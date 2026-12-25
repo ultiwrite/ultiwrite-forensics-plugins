@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ultiwrite-forensics",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "description": "Document forensics. Metadata analysis. No permanent document retention.",
   "author": {
     "name": "DWS Offshore Fund",
@@ -78,7 +78,7 @@
         }
       },
       "publication": {
-        "release_notes": "Ultiwrite Forensics 1.0.22 completes the canonical ultiwrite.tech website/OAuth/API cutover while preserving https://mcp.ultiwrite.co/mcp and Official MCP Registry co.ultiwrite/forensics, restores OAuth authorization routing to https://ultiwrite.tech/oauth/authorize, ships JSON 405 handlers, 10-workflow promptContract validation, machine-readable canonical commercial checkout guidance, 4-class organic adoption funnel telemetry, 10 real-engine differentiation samples with deterministic plain-text observability checks, and deep ZIP provenance checks under ultiwrite/ultiwrite-forensics-plugins."
+        "release_notes": "Ultiwrite Forensics 1.0.23 completes the canonical ultiwrite.tech website/OAuth/API cutover while preserving https://mcp.ultiwrite.co/mcp and Official MCP Registry co.ultiwrite/forensics, restores OAuth authorization routing to https://ultiwrite.tech/oauth/authorize, ships JSON 405 handlers, 10-workflow promptContract validation, machine-readable canonical commercial checkout guidance, 4-class organic adoption funnel telemetry, 10 real-engine differentiation samples with deterministic plain-text observability checks, and deep ZIP provenance checks under ultiwrite/ultiwrite-forensics-plugins."
       }
     }
   }
