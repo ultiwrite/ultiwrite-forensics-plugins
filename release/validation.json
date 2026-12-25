@@ -1,8 +1,8 @@
 {
   "product": "ultiwrite-forensics",
-  "version": "1.0.22",
-  "manifestSha256": "c40d762e9a95a921bb9d7a40268640eb27a814f6215ae6abc035a7cad79bdc79",
-  "validatedAt": "2026-12-24T22:59:07.036Z",
+  "version": "1.0.23",
+  "manifestSha256": "8190c647c211ede8b3009e3b5c485cb93b480044cb61b5c483c11f6cfda72727",
+  "validatedAt": "2026-12-25T02:11:50.859Z",
   "results": {
     "prompt-contract": {
       "checks": {
